@@ -3,3 +3,5 @@
 @import url(../vendor/vendor.css);
 @import url(../block/header/header.css);
 @import url(../block/main/main.css);
+@import url(../block/main/About.css);
+@import url(../block/main/Skills.css);

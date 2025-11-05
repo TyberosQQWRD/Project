@@ -1,0 +1,53 @@
+.Skills {
+    height: 637px;
+    background-color: var(--secondary-color);
+}
+.SkillFlex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.FlexP1 {
+    font-family: "Inter-Regular";
+    font-size: 14px;
+    opacity: 25%;
+    margin-top: 80px;
+    margin-bottom: 0;
+}
+
+.FlexP2 {
+    font-family: "Inter-Regular";
+    font-size: 16px;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.SkillFlex h1 {
+    font-family: "Inter-Bold";
+    font-size: 40px;
+    margin-top: 40px;
+    margin-bottom: 0;
+}
+
+.Govno {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.CheMogu {
+    font-family: "Inter-Regular";
+    display: grid;
+    padding: 1rem;
+    row-gap: 1rem;
+    column-gap: 2rem;
+    /* grid-template-columns: repeat(1fr); */
+}
+
+.CheMogu li {
+    display: inline;
+    background-color: var(--third-color);
+    color: white;
+}
